@@ -2,6 +2,8 @@
 
 Exploiting .NET CLR JIT environments.
 
+[Explanation and Blogpost](https://arjunjuneja.com/blog/2025/08/08/chimera)
+
 ## Building
 
 ```bash
@@ -22,3 +24,4 @@ if (auto init_result = allocator.initialize()) {
     }
 }
 ```
+
